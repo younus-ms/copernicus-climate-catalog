@@ -1,0 +1,104 @@
+{
+ "checked": 16,
+ "matched": 16,
+ "rows": [
+  [
+   "collections in one STAC catalogue",
+   "148",
+   "148",
+   true
+  ],
+  [
+   "licensed CC-BY-4.0",
+   "64.2%",
+   "95 (64.2%)",
+   true
+  ],
+  [
+   "carry the literal licence value",
+   "35.8%",
+   "53 (35.8%)",
+   true
+  ],
+  [
+   "product type «Reanalysis»",
+   "35.8%",
+   "53 (35.8%)",
+   true
+  ],
+  [
+   "spatial tag «Global»",
+   "65.5%",
+   "97 (65.5%)",
+   true
+  ],
+  [
+   "spatial tag «Europe»",
+   "25.7%",
+   "38 (25.7%)",
+   true
+  ],
+  [
+   "bounded temporal interval",
+   "129",
+   "129",
+   true
+  ],
+  [
+   "temporal span varies",
+   "112.9%",
+   "CV 112.9%",
+   true
+  ],
+  [
+   "the temporal span varies",
+   "112.9%",
+   "CV 112.9%",
+   true
+  ],
+  [
+   "European cut",
+   "25.7%",
+   "25.7%",
+   true
+  ],
+  [
+   "score 90 or above",
+   "91",
+   "91",
+   true
+  ],
+  [
+   "below 50 on FAIR",
+   "3",
+   "3",
+   true
+  ],
+  [
+   "reported available at catalogue time",
+   "140",
+   "140",
+   true
+  ],
+  [
+   "only asset in every record is a thumbnail",
+   "148 thumbnails",
+   "148 thumbnails",
+   true
+  ],
+  [
+   "duplicate titles",
+   "0",
+   "0",
+   true
+  ],
+  [
+   "have no start date",
+   "3",
+   "3",
+   true
+  ]
+ ],
+ "when": "2026-12-27",
+ "method": "verify/recompute.py reloads the catalogue with its own code and compares its figures with the rendered page"
+}

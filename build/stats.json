@@ -1,0 +1,6815 @@
+{
+ "n": 148,
+ "keys": {
+  "prod": 148,
+  "temp": 148,
+  "space": 148,
+  "domain": 148,
+  "prov": 148
+ },
+ "prod": {
+  "Reanalysis": 53,
+  "Satellite observations": 45,
+  "Climate projections": 30,
+  "In-situ observations": 15,
+  "Climate indices": 11,
+  "Seasonal forecasts": 9,
+  "Derived reanalysis": 1
+ },
+ "temp": {
+  "Past": 143,
+  "Present": 53,
+  "Future": 38
+ },
+ "space": {
+  "Global": 97,
+  "Europe": 38,
+  "Arctic": 7,
+  "Antarctic and Greenland": 3,
+  "North Hemisphere": 1
+ },
+ "domain": {
+  "Atmosphere (surface)": 63,
+  "Atmosphere (upper air)": 49,
+  "Land (hydrology)": 31,
+  "Land (biosphere)": 22,
+  "Ocean (physics)": 18,
+  "Land (cryosphere)": 10,
+  "Atmosphere (composition)": 6,
+  "Land (physics)": 4,
+  "Atmosphere (upper level)": 3,
+  "Ocean (biochemistry)": 1,
+  "Ocean (surface)": 1,
+  "Ocean (biology)": 1
+ },
+ "prov": {
+  "Copernicus C3S": 81,
+  "EUMETSAT SAF": 7,
+  "ESA CCI": 3,
+  "ECMWF": 2
+ },
+ "licence": {
+  "CC-BY-4.0": 95,
+  "other": 53
+ },
+ "freq": {
+  "Not planned": 40,
+  "Monthly": 30,
+  "Semiannual": 16,
+  "Daily": 14,
+  "Annual": 13,
+  "Irregular": 8,
+  "Quarterly": 3,
+  "Three times a month": 1,
+  "Three times a year": 1,
+  "Biennial": 1,
+  "Annually": 1,
+  "As needed": 1
+ },
+ "no_doi": 4,
+ "doi_domains": {
+  "10.24381": 144,
+  "none": 4
+ },
+ "disabled": [
+  "insitu-observations-near-surface-temperature-us-climate-reference-network"
+ ],
+ "spans": [
+  0.783025325119781,
+  0.783025325119781,
+  0.783025325119781,
+  0.783025325119781,
+  0.783025325119781,
+  6.160164271047228,
+  9.834360027378509,
+  9.91375770020534,
+  9.91375770020534,
+  12.996577686516085,
+  12.996577686516085,
+  15.997262149212867,
+  17.998631074606433,
+  18.015058179329227,
+  19.000684462696782,
+  19.99726214921287,
+  21.245722108145106,
+  21.489390828199863,
+  22.746064339493497,
+  22.746064339493497,
+  23.67419575633128,
+  23.849418206707735,
+  23.98904859685147,
+  24.49281314168378,
+  24.829568788501028,
+  25.749486652977414,
+  25.911019849418206,
+  26.650239561943874,
+  29.078713210130047,
+  29.585215605749486,
+  29.998631074606433,
+  30.529774127310063,
+  30.584531143052704,
+  33.002053388090346,
+  33.36618754277892,
+  33.497604380561256,
+  33.91375770020534,
+  35.331964407939765,
+  36.07939767282683,
+  36.07939767282683,
+  36.07939767282683,
+  36.07939767282683,
+  36.07939767282683,
+  39.997262149212865,
+  39.997262149212865,
+  39.997262149212865,
+  40.24914442162902,
+  40.33127994524298,
+  40.79123887748118,
+  41.3305954825462,
+  41.333333333333336,
+  41.998631074606436,
+  42.078028747433265,
+  42.078028747433265,
+  42.078028747433265,
+  42.078028747433265,
+  44.24366872005476,
+  44.82683093771389,
+  44.86242299794661,
+  45.16632443531827,
+  45.16632443531827,
+  45.91375770020534,
+  45.91375770020534,
+  45.91375770020534,
+  45.91375770020534,
+  45.998631074606436,
+  46.997946611909654,
+  47.4113620807666,
+  47.493497604380565,
+  47.49623545516769,
+  47.832991101984945,
+  47.832991101984945,
+  47.87132101300479,
+  47.9151266255989,
+  47.964407939767284,
+  48.12867898699521,
+  48.134154688569474,
+  48.19438740588638,
+  56.24914442162902,
+  64.71184120465435,
+  67.00068446269678,
+  68.83230663928816,
+  69.99589322381931,
+  71.99726214921287,
+  76.83230663928816,
+  76.83230663928816,
+  76.96919917864476,
+  76.96919917864476,
+  76.99657768651609,
+  84.93086926762491,
+  85.35249828884326,
+  86.55715263518138,
+  86.72689938398358,
+  86.83367556468173,
+  86.83367556468173,
+  86.83367556468173,
+  86.97056810403834,
+  86.97056810403834,
+  86.97056810403834,
+  86.97056810403834,
+  87.05817932922656,
+  99.99726214921287,
+  99.99726214921287,
+  99.99726214921287,
+  100.99657768651609,
+  123.99726214921287,
+  124.99657768651609,
+  124.99657768651609,
+  128.99657768651608,
+  129.99863107460644,
+  130.9952087611225,
+  130.9952087611225,
+  149.9958932238193,
+  149.9958932238193,
+  149.99863107460644,
+  150.91307323750857,
+  153.9958932238193,
+  160.99657768651608,
+  160.99657768651608,
+  250.99247091033538,
+  250.99247091033538,
+  270.9952087611225,
+  275.9917864476386,
+  300.9911019849418,
+  308.1478439425051,
+  440.98836413415466,
+  440.98836413415466,
+  440.98836413415466,
+  450.98699520876113
+ ],
+ "span": {
+  "n": 129,
+  "mean": 78.54452456372135,
+  "median": 45.91375770020534,
+  "sd": 88.69352350917843,
+  "lo": 0.783025325119781,
+  "hi": 450.98699520876113
+ },
+ "global": 97,
+ "bbox_full": 103,
+ "starts": {
+  "1979": 15,
+  "1940": 13,
+  "1950": 12,
+  "2002": 8,
+  "1984": 7,
+  "1981": 7,
+  "1978": 5,
+  "1990": 5,
+  "1970": 5,
+  "2018": 5,
+  "1995": 4,
+  "1986": 4,
+  "1992": 4,
+  "1850": 4,
+  "2000": 3,
+  "2017": 3,
+  "1982": 3,
+  "1993": 3,
+  "none": 3,
+  "1860": 3,
+  "1958": 2,
+  "1750": 2,
+  "2006": 2,
+  "1951": 2,
+  "1985": 2,
+  "1976": 2,
+  "1939": 1,
+  "1998": 1,
+  "1975": 1,
+  "2001": 1,
+  "2020": 1,
+  "2003": 1,
+  "2013": 1,
+  "1871": 1,
+  "1994": 1,
+  "1997": 1,
+  "1718": 1,
+  "1961": 1,
+  "1924": 1,
+  "1948": 1,
+  "1901": 1,
+  "1996": 1,
+  "1991": 1,
+  "1949": 1,
+  "1960": 1,
+  "1800": 1
+ },
+ "ends": {
+  "2026": 59,
+  "none": 19,
+  "2025": 15,
+  "2100": 12,
+  "2019": 6,
+  "2018": 5,
+  "2024": 4,
+  "2300": 4,
+  "2017": 3,
+  "2022": 2,
+  "2023": 2,
+  "2085": 2
+ },
+ "desc": {
+  "mean": 2364.7297297297296,
+  "median": 2288.5,
+  "lo": 716,
+  "hi": 4929
+ },
+ "nkw": {
+  "mean": 5.918918918918919,
+  "median": 6.0,
+  "lo": 0,
+  "hi": 9
+ },
+ "rows": [
+  {
+   "id": "derived-era5-single-levels-daily-statistics",
+   "title": "ERA5 post-processed daily statistics on single levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.4991cf48",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-12-21",
+   "span_years": 86.97056810403834,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2024-10-14T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2190
+  },
+  {
+   "id": "reanalysis-era5-land-timeseries",
+   "title": "ERA5 Land hourly time-series data from 1950 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/ee82e357",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Land (hydrology)",
+    "Land (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2026-12-31",
+   "span_years": 76.99657768651609,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2025-06-04T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2468
+  },
+  {
+   "id": "derived-era5-pressure-levels-daily-statistics",
+   "title": "ERA5 post-processed daily statistics on pressure levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.50314f4c",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-12-21",
+   "span_years": 86.97056810403834,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2024-10-14T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2078
+  },
+  {
+   "id": "reanalysis-era5-pressure-levels",
+   "title": "ERA5 hourly data on pressure levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.bd0915c6",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-12-21",
+   "span_years": 86.97056810403834,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2830
+  },
+  {
+   "id": "derived-utci-historical",
+   "title": "Thermal comfort indices derived from ERA5 reanalysis",
+   "licence": "other",
+   "doi": "10.24381/cds.553b7518",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1939-12-01",
+   "t1": "2026-12-22",
+   "span_years": 87.05817932922656,
+   "bbox": [
+    0.0,
+    -60.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 150.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2020-01-15T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1137
+  },
+  {
+   "id": "reanalysis-era5-single-levels",
+   "title": "ERA5 hourly data on single levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.adbb2d47",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-12-21",
+   "span_years": 86.97056810403834,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2828
+  },
+  {
+   "id": "satellite-sea-ice-concentration",
+   "title": "Sea ice concentration from 1978 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.3cd8b812",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1978-10-01",
+   "t1": "2026-12-11",
+   "span_years": 48.19438740588638,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2020-12-21T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3294
+  },
+  {
+   "id": "reanalysis-era5-land",
+   "title": "ERA5-Land hourly data from 1950 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.e2161bac",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Land (hydrology)",
+    "Land (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2026-12-21",
+   "span_years": 76.96919917864476,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2019-07-12T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2245
+  },
+  {
+   "id": "satellite-sea-ice-edge-type",
+   "title": "Sea ice edge and type daily gridded data from 1978 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.29c46d83",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1978-10-25",
+   "t1": "2026-12-11",
+   "span_years": 48.12867898699521,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2020-12-21T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3391
+  },
+  {
+   "id": "reanalysis-era5-single-levels-timeseries",
+   "title": "ERA5 hourly time-series data on single levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/1cf1ad76",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2024-12-06",
+   "span_years": 84.93086926762491,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2025-03-17T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2601
+  },
+  {
+   "id": "derived-utci-historical-timeseries",
+   "title": "Thermal comfort indices time-series derived from ERA5 reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": null,
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2025-05-09",
+   "span_years": 85.35249828884326,
+   "bbox": [
+    0.0,
+    -60.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 150.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2026-04-23T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2198
+  },
+  {
+   "id": "derived-era5-land-daily-statistics",
+   "title": "ERA5-Land post-processed daily statistics from 1950 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.e9c9c792",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Land (hydrology)",
+    "Land (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2026-12-21",
+   "span_years": 76.96919917864476,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-27T00:00:00Z",
+   "published": "2024-10-14T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2466
+  },
+  {
+   "id": "sis-agrometeorological-indicators",
+   "title": "Agrometeorological indicators from 1979 to present derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.6c68c9bb",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2026-12-19",
+   "span_years": 47.964407939767284,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-26T00:00:00Z",
+   "published": "2020-01-30T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1205
+  },
+  {
+   "id": "sis-agrometeorological-indicators-timeseries",
+   "title": "Agrometeorological indicators time-series from 1979 to present derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/f9c1f09d",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2026-12-01",
+   "span_years": 47.9151266255989,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-26T00:00:00Z",
+   "published": "2026-06-01T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2700
+  },
+  {
+   "id": "satellite-sea-surface-temperature",
+   "title": "Global sea surface temperature derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.cf608234",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1979-07-13",
+   "t1": "2026-12-10",
+   "span_years": 47.4113620807666,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-26T00:00:00Z",
+   "published": "2019-12-13T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2848
+  },
+  {
+   "id": "insitu-gridded-observations-europe",
+   "title": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations",
+   "licence": "other",
+   "doi": "10.24381/cds.151d3ec6",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1950-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -40.0,
+    25.0,
+    75.0,
+    75.0
+   ],
+   "lon_span": 115.0,
+   "lat_span": 50.0,
+   "updated": "2026-12-25T00:00:00Z",
+   "published": "2020-02-15T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2471
+  },
+  {
+   "id": "satellite-soil-moisture",
+   "title": "Soil moisture gridded data from 1978 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.d7782f18",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1978-11-01",
+   "t1": "2026-12-20",
+   "span_years": 48.134154688569474,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-25T00:00:00Z",
+   "published": "2018-10-25T00:00:00Z",
+   "freq": "Three times a month",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2443
+  },
+  {
+   "id": "satellite-total-column-water-vapour-ocean",
+   "title": "Monthly and 6-hourly total column water vapour over ocean from 1988 to 2020 derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.92db7fef",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "EUMETSAT SAF"
+   ],
+   "t0": "2002-05-01",
+   "t1": "2012-03-01",
+   "span_years": 9.834360027378509,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2022-02-14T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1825
+  },
+  {
+   "id": "satellite-precipitation-microwave",
+   "title": "Precipitation monthly and daily gridded data from 2000 to 2017 derived from satellite microwave observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.ada9c583",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2000-01-01",
+   "t1": "2017-12-31",
+   "span_years": 17.998631074606433,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2022-02-25T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2408
+  },
+  {
+   "id": "satellite-greenland-ice-sheet-velocity",
+   "title": "Ice sheet velocity for Antarctica and Greenland derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.0b96b838",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Antarctic and Greenland"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "2017-10-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -73.0,
+    60.0,
+    -10.0,
+    83.0
+   ],
+   "lon_span": 63.0,
+   "lat_span": 23.0,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2020-10-16T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1948
+  },
+  {
+   "id": "insitu-glaciers-extent",
+   "title": "Glaciers distribution data from the Randolph Glacier Inventory for year 2000",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.553f1387",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1998-01-01",
+   "t1": "2010-12-31",
+   "span_years": 12.996577686516085,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1843
+  },
+  {
+   "id": "satellite-total-column-water-vapour-land-ocean",
+   "title": "Global monthly and daily high-spatial resolution of total column water vapour from 2002 to 2017 derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.8e0e4724",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2002-01-01",
+   "t1": "2017-12-31",
+   "span_years": 15.997262149212867,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2022-02-14T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3521
+  },
+  {
+   "id": "derived-gridded-glacier-mass-change",
+   "title": "Glacier mass change gridded data from 1976 to present derived from the Fluctuations of Glaciers Database",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.ba597449",
+   "prod": [
+    "Satellite observations",
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "1975-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -179.75,
+    -89.75,
+    179.75,
+    89.75
+   ],
+   "lon_span": 359.5,
+   "lat_span": 179.5,
+   "updated": "2026-12-22T00:00:00Z",
+   "published": "2023-01-31T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2794
+  },
+  {
+   "id": "satellite-fire-burned-area",
+   "title": "Fire burned area from 2001 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.f333cf85",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "2001-01-01",
+   "t1": "2022-04-01",
+   "span_years": 21.245722108145106,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-21T00:00:00Z",
+   "published": "2019-11-22T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2104
+  },
+  {
+   "id": "satellite-fire-radiative-power",
+   "title": "Fire radiative power and active fire pixels from 2020 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.95afd6ae",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "2020-01-01",
+   "t1": "2026-02-28",
+   "span_years": 6.160164271047228,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-21T00:00:00Z",
+   "published": "2021-12-15T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3480
+  },
+  {
+   "id": "satellite-ice-sheet-mass-balance",
+   "title": "Gravimetric mass balance data for the Antarctic and Greenland ice sheets derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.38b9366c",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Antarctic and Greenland"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "2003-01-01",
+   "t1": "2022-12-31",
+   "span_years": 19.99726214921287,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    85.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 175.0,
+   "updated": "2026-12-18T00:00:00Z",
+   "published": "2021-04-30T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1167
+  },
+  {
+   "id": "satellite-earth-radiation-budget",
+   "title": "Earth's radiation budget from 1979 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.85a8f66e",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "ESA CCI",
+    "EUMETSAT SAF"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2026-07-01",
+   "span_years": 47.49623545516769,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-18T00:00:00Z",
+   "published": "2021-06-03T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1899
+  },
+  {
+   "id": "satellite-lake-water-leaving-reflectance",
+   "title": "Lake water-leaving reflectance global 300m data from 2002 to present derived from optical satellites",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/8d830f58",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2002-04-29",
+   "t1": "2025-12-31",
+   "span_years": 23.67419575633128,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-16T00:00:00Z",
+   "published": "2026-12-16T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2086
+  },
+  {
+   "id": "satellite-lake-ice-cover",
+   "title": "Lake ice cover from 2000 to 2023 derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/e30d8d3e",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2000-02-24",
+   "t1": "2023-12-31",
+   "span_years": 23.849418206707735,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-16T00:00:00Z",
+   "published": "2026-12-16T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1565
+  },
+  {
+   "id": "reanalysis-oras5",
+   "title": "ORAS5 global ocean reanalysis monthly data from 1958 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.67e8eeb7",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1958-01-01",
+   "t1": "2026-11-01",
+   "span_years": 68.83230663928816,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-15T00:00:00Z",
+   "published": "2021-09-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2677
+  },
+  {
+   "id": "satellite-methane",
+   "title": "Methane data from 2002 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.b25419f8",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)"
+   ],
+   "prov": [],
+   "t0": "2002-10-01",
+   "t1": "2025-06-30",
+   "span_years": 22.746064339493497,
+   "bbox": [
+    0.0,
+    -70.0,
+    360.0,
+    70.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 140.0,
+   "updated": "2026-12-13T00:00:00Z",
+   "published": "2018-07-15T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 4337
+  },
+  {
+   "id": "satellite-ist-sst-polar",
+   "title": "Sea ice surface temperature derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/4e222208",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1982-01-01",
+   "t1": "2026-10-30",
+   "span_years": 44.82683093771389,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-12T00:00:00Z",
+   "published": "2026-03-12T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2288
+  },
+  {
+   "id": "satellite-ist-sst-global",
+   "title": "Combined sea surface and sea ice surface temperature data derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/9b0f528b",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1982-01-01",
+   "t1": "2026-11-12",
+   "span_years": 44.86242299794661,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-12T00:00:00Z",
+   "published": "2026-03-12T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2075
+  },
+  {
+   "id": "sis-european-wind-storm-reanalysis",
+   "title": "Windstorm tracks and footprints derived from reanalysis over Europe between 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/bf1f06a9",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-02-01",
+   "t1": "2026-10-24",
+   "span_years": 86.72689938398358,
+   "bbox": [
+    -80.0,
+    5.0,
+    35.0,
+    70.0
+   ],
+   "lon_span": 115.0,
+   "lat_span": 65.0,
+   "updated": "2026-12-12T00:00:00Z",
+   "published": "2025-06-12T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2165
+  },
+  {
+   "id": "satellite-carbon-dioxide",
+   "title": "Carbon dioxide data from 2002 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.f74805c8",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)"
+   ],
+   "prov": [],
+   "t0": "2002-10-01",
+   "t1": "2025-06-30",
+   "span_years": 22.746064339493497,
+   "bbox": [
+    0.0,
+    -70.0,
+    360.0,
+    70.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 140.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2018-07-15T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 4618
+  },
+  {
+   "id": "reanalysis-cerra-pressure-levels",
+   "title": "CERRA sub-daily regional reanalysis data for Europe on pressure levels from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.a39ff99f",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (upper level)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-09-30",
+   "span_years": 42.078028747433265,
+   "bbox": [
+    17.0,
+    20.0,
+    35.0,
+    65.0
+   ],
+   "lon_span": 18.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2022-08-02T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3143
+  },
+  {
+   "id": "reanalysis-cerra-height-levels",
+   "title": "CERRA sub-daily regional reanalysis data for Europe on height levels from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.38b394e6",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (upper level)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-09-30",
+   "span_years": 42.078028747433265,
+   "bbox": [
+    17.0,
+    20.0,
+    35.0,
+    65.0
+   ],
+   "lon_span": 18.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2022-08-02T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3267
+  },
+  {
+   "id": "reanalysis-cerra-model-levels",
+   "title": "CERRA sub-daily regional reanalysis data for Europe on model levels from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.7c27fd20",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (upper level)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-09-30",
+   "span_years": 42.078028747433265,
+   "bbox": [
+    17.0,
+    20.0,
+    35.0,
+    65.0
+   ],
+   "lon_span": 18.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2022-08-02T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2954
+  },
+  {
+   "id": "satellite-aerosol-properties",
+   "title": "Aerosol properties gridded data from 1995 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.239d815c",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1995-06-01",
+   "t1": "2025-12-31",
+   "span_years": 30.584531143052704,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2019-12-11T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1615
+  },
+  {
+   "id": "reanalysis-cerra-single-levels",
+   "title": "CERRA sub-daily regional reanalysis data for Europe on single levels from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.622a565a",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-09-30",
+   "span_years": 42.078028747433265,
+   "bbox": [
+    17.0,
+    20.0,
+    35.0,
+    65.0
+   ],
+   "lon_span": 18.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-11T00:00:00Z",
+   "published": "2022-08-02T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3163
+  },
+  {
+   "id": "satellite-lake-water-temperature",
+   "title": "Lake surface water temperature from 1995 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.d36187ac",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [],
+   "t0": "1995-06-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2020-08-31T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2016
+  },
+  {
+   "id": "satellite-groundwater-storage",
+   "title": "Groundwater storage change data from 2002 to present derived from satellite gravimetry observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/9e9307b0",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2002-04-04",
+   "t1": "2023-09-30",
+   "span_years": 21.489390828199863,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2026-10-27T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2198
+  },
+  {
+   "id": "sis-temperature-statistics",
+   "title": "Temperature statistics for Europe derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.8be2c014",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1986-01-01",
+   "t1": "2085-12-31",
+   "span_years": 99.99726214921287,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2019-11-26T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1106
+  },
+  {
+   "id": "satellite-lake-water-level",
+   "title": "Lake water levels from 1992 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.5714c668",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [],
+   "t0": "1992-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2020-08-04T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2137
+  },
+  {
+   "id": "satellite-terrestrial-water-storage",
+   "title": "Terrestrial water storage anomaly data from 2002 to present derived from satellite gravimetry observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/c6f5085a",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2002-04-04",
+   "t1": "2026-03-31",
+   "span_years": 23.98904859685147,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2026-04-07T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1683
+  },
+  {
+   "id": "sis-heat-and-cold-spells",
+   "title": "Heat waves and cold spells in  Europe derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.9e7ca677",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1986-01-01",
+   "t1": "2085-12-31",
+   "span_years": 99.99726214921287,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2019-11-07T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1075
+  },
+  {
+   "id": "derived-drought-historical-monthly",
+   "title": "Monthly drought indices from 1940 to present derived from ERA5 reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/9bea5e16",
+   "prod": [
+    "Reanalysis",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "ECMWF"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-11-01",
+   "span_years": 86.83367556468173,
+   "bbox": [
+    -179.8,
+    -89.8,
+    179.8,
+    83.8
+   ],
+   "lon_span": 359.6,
+   "lat_span": 173.6,
+   "updated": "2026-12-10T00:00:00Z",
+   "published": "2025-02-24T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2718
+  },
+  {
+   "id": "satellite-precipitation-microwave-infrared",
+   "title": "Daily and monthly Global Interpolated RAinFall Estimation (GIRAFE) data derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.8a2d56ee",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "EUMETSAT SAF"
+   ],
+   "t0": "2002-01-01",
+   "t1": "2026-10-31",
+   "span_years": 24.829568788501028,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-08T00:00:00Z",
+   "published": "2024-12-18T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2783
+  },
+  {
+   "id": "sis-energy-derived-reanalysis",
+   "title": "Climate and energy indicators for Europe from 1979 to present derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.4bd77450",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1979-01-01",
+   "t1": "2026-11-01",
+   "span_years": 47.832991101984945,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-08T00:00:00Z",
+   "published": "2020-12-18T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2171
+  },
+  {
+   "id": "sis-energy-global-reanalysis",
+   "title": "Global climate and energy indicators from 1950 to present derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/3bb607bd",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2026-11-01",
+   "span_years": 76.83230663928816,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-12-07T00:00:00Z",
+   "published": "2026-06-02T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1966
+  },
+  {
+   "id": "reanalysis-era5-pressure-levels-monthly-means",
+   "title": "ERA5 monthly averaged data on pressure levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.6860a573",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-11-01",
+   "span_years": 86.83367556468173,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-06T00:00:00Z",
+   "published": "2019-04-18T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3441
+  },
+  {
+   "id": "reanalysis-era5-land-monthly-means",
+   "title": "ERA5-Land monthly averaged data from 1950 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.68d2bb30",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Land (hydrology)",
+    "Land (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2026-11-01",
+   "span_years": 76.83230663928816,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-06T00:00:00Z",
+   "published": "2019-06-23T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1171
+  },
+  {
+   "id": "reanalysis-era5-single-levels-monthly-means",
+   "title": "ERA5 monthly averaged data on single levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.f17050d7",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2026-11-01",
+   "span_years": 86.83367556468173,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-06T00:00:00Z",
+   "published": "2019-04-18T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2893
+  },
+  {
+   "id": "seasonal-original-pressure-levels",
+   "title": "Seasonal forecast subdaily data on pressure levels",
+   "licence": "other",
+   "doi": "10.24381/cds.50ed0a73",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1981-01-01",
+   "t1": "2026-12-01",
+   "span_years": 45.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3148
+  },
+  {
+   "id": "seasonal-postprocessed-single-levels",
+   "title": "Seasonal forecast anomalies on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.7e37c951",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2017-01-01",
+   "t1": "2026-12-01",
+   "span_years": 9.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3093
+  },
+  {
+   "id": "seasonal-monthly-pressure-levels",
+   "title": "Seasonal forecast monthly statistics on pressure levels",
+   "licence": "other",
+   "doi": "10.24381/cds.0b79e7c5",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1981-01-01",
+   "t1": "2026-12-01",
+   "span_years": 45.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3134
+  },
+  {
+   "id": "ecv-for-climate-change",
+   "title": "Essential climate variables for assessment of climate variability from 1979 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/7470b643",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)",
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1979-01-01",
+   "t1": "2026-11-01",
+   "span_years": 47.832991101984945,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-11-07T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1320
+  },
+  {
+   "id": "seasonal-original-single-levels",
+   "title": "Seasonal forecast daily and subdaily data on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.181d637e",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1981-01-01",
+   "t1": "2026-12-01",
+   "span_years": 45.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3207
+  },
+  {
+   "id": "seasonal-postprocessed-pressure-levels",
+   "title": "Seasonal forecast anomalies on pressure levels",
+   "licence": "other",
+   "doi": "10.24381/cds.7d481b7a",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2017-01-01",
+   "t1": "2026-12-01",
+   "span_years": 9.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3095
+  },
+  {
+   "id": "seasonal-monthly-single-levels",
+   "title": "Seasonal forecast monthly statistics on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.68dd14c3",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1981-01-01",
+   "t1": "2026-12-01",
+   "span_years": 45.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3132
+  },
+  {
+   "id": "seasonal-monthly-ocean",
+   "title": "Seasonal forecast monthly averages of ocean variables",
+   "licence": "other",
+   "doi": "10.24381/cds.2f9be611",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1993-01-01",
+   "t1": "2026-12-01",
+   "span_years": 33.91375770020534,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-05T00:00:00Z",
+   "published": "2023-03-10T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3416
+  },
+  {
+   "id": "reanalysis-cerra-land",
+   "title": "CERRA-Land sub-daily regional reanalysis data for Europe from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.a7f3cd0b",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2025-12-31",
+   "span_years": 41.3305954825462,
+   "bbox": [
+    17.0,
+    20.0,
+    35.0,
+    65.0
+   ],
+   "lon_span": 18.0,
+   "lat_span": 45.0,
+   "updated": "2026-12-04T00:00:00Z",
+   "published": "2022-11-15T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3978
+  },
+  {
+   "id": "insitu-gridded-observations-euradclim",
+   "title": "1-h and 24-h precipitation accumulations for Europe from 2013 to present derived from gauge-adjusted radar observations (EURADCLIM)",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/bd67061a",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2013-01-01",
+   "t1": "2025-12-31",
+   "span_years": 12.996577686516085,
+   "bbox": [
+    -39.5,
+    31.76,
+    57.78,
+    73.92
+   ],
+   "lon_span": 97.28,
+   "lat_span": 42.16,
+   "updated": "2026-12-03T00:00:00Z",
+   "published": "2026-12-03T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3019
+  },
+  {
+   "id": "satellite-albedo",
+   "title": "Surface albedo 10-daily gridded data from 1981 to present",
+   "licence": "other",
+   "doi": "10.24381/cds.ea87ed30",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "1981-09-01",
+   "t1": "2026-11-01",
+   "span_years": 45.16632443531827,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-01T00:00:00Z",
+   "published": "2018-07-16T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2249
+  },
+  {
+   "id": "satellite-sea-level-global",
+   "title": "Sea level gridded data from satellite observations for the global ocean from 1993 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.4c328c78",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1993-01-01",
+   "t1": "2026-05-15",
+   "span_years": 33.36618754277892,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-01T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": "Three times a year",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 3113
+  },
+  {
+   "id": "satellite-lai-fapar",
+   "title": "Leaf area index and fraction absorbed of photosynthetically active radiation 10-daily gridded data from 1981 to present",
+   "licence": "other",
+   "doi": "10.24381/cds.7e59b01a",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "1981-09-01",
+   "t1": "2026-11-01",
+   "span_years": 45.16632443531827,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-12-01T00:00:00Z",
+   "published": "2018-07-16T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1916
+  },
+  {
+   "id": "reanalysis-cerra-single-levels-timeseries",
+   "title": "CERRA sub-daily regional reanalysis time-series data for Europe on single levels from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/b45bba0e",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-09-01",
+   "span_years": 41.998631074606436,
+   "bbox": [
+    -60.0,
+    15.0,
+    74.95,
+    79.95
+   ],
+   "lon_span": 134.95,
+   "lat_span": 64.95,
+   "updated": "2026-11-30T00:00:00Z",
+   "published": "2026-12-01T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2033
+  },
+  {
+   "id": "reanalysis-carra-height-levels",
+   "title": "Arctic regional reanalysis on height levels from 1991 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.8679900d",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1990-09-01",
+   "t1": "2026-09-30",
+   "span_years": 36.07939767282683,
+   "bbox": [
+    360.0,
+    65.0,
+    0.0,
+    90.0
+   ],
+   "lon_span": -360.0,
+   "lat_span": 25.0,
+   "updated": "2026-11-30T00:00:00Z",
+   "published": "2021-03-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2528
+  },
+  {
+   "id": "reanalysis-carra-pressure-levels",
+   "title": "Arctic regional reanalysis on pressure levels from 1991 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.e3c841ad",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1990-09-01",
+   "t1": "2026-09-30",
+   "span_years": 36.07939767282683,
+   "bbox": [
+    360.0,
+    65.0,
+    0.0,
+    90.0
+   ],
+   "lon_span": -360.0,
+   "lat_span": 25.0,
+   "updated": "2026-11-30T00:00:00Z",
+   "published": "2021-03-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2530
+  },
+  {
+   "id": "insitu-gridded-observations-alpine-precipitation",
+   "title": "Alpine gridded monthly precipitation data since 1871 derived from in-situ observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.6a6d1bc3",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1871-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    4.0,
+    43.0,
+    17.5,
+    49.0
+   ],
+   "lon_span": 13.5,
+   "lat_span": 6.0,
+   "updated": "2026-11-30T00:00:00Z",
+   "published": "2021-12-15T00:00:00Z",
+   "freq": "Biennial",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2362
+  },
+  {
+   "id": "reanalysis-carra-model-levels",
+   "title": "Arctic regional reanalysis on model levels from 1991 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.d29ad2c6",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1990-09-01",
+   "t1": "2026-09-30",
+   "span_years": 36.07939767282683,
+   "bbox": [
+    360.0,
+    65.0,
+    0.0,
+    90.0
+   ],
+   "lon_span": -360.0,
+   "lat_span": 25.0,
+   "updated": "2026-11-30T00:00:00Z",
+   "published": "2021-03-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2546
+  },
+  {
+   "id": "reanalysis-carra-single-levels",
+   "title": "Arctic regional reanalysis on single levels from 1991 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.713858f6",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1990-09-01",
+   "t1": "2026-09-30",
+   "span_years": 36.07939767282683,
+   "bbox": [
+    15.0,
+    60.0,
+    65.0,
+    72.0
+   ],
+   "lon_span": 50.0,
+   "lat_span": 12.0,
+   "updated": "2026-11-27T00:00:00Z",
+   "published": "2021-03-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2595
+  },
+  {
+   "id": "reanalysis-carra-means",
+   "title": "Arctic regional reanalysis daily and monthly data from 1991 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/43a81317",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Land (cryosphere)",
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1990-09-01",
+   "t1": "2026-09-30",
+   "span_years": 36.07939767282683,
+   "bbox": [
+    15.0,
+    60.0,
+    65.0,
+    72.0
+   ],
+   "lon_span": 50.0,
+   "lat_span": 12.0,
+   "updated": "2026-11-27T00:00:00Z",
+   "published": "2025-09-01T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2128
+  },
+  {
+   "id": "satellite-cloud-properties",
+   "title": "Cloud properties global gridded monthly and daily data from 1979 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.68653055",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "ESA CCI",
+    "EUMETSAT SAF"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2026-11-15",
+   "span_years": 47.87132101300479,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-11-22T00:00:00Z",
+   "published": "2022-06-01T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2557
+  },
+  {
+   "id": "satellite-land-cover",
+   "title": "Land cover classification gridded maps from 1992 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.006f2c9a",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "1992-01-01",
+   "t1": "2025-01-01",
+   "span_years": 33.002053388090346,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-11-19T00:00:00Z",
+   "published": "2019-10-24T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1693
+  },
+  {
+   "id": "satellite-upper-troposphere-humidity",
+   "title": "Upper tropospheric humidity gridded data derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.42b801d3",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "EUMETSAT SAF"
+   ],
+   "t0": "1994-07-06",
+   "t1": "2021-02-28",
+   "span_years": 26.650239561943874,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-11-19T00:00:00Z",
+   "published": "2021-04-20T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2205
+  },
+  {
+   "id": "reanalysis-oras5-timeseries",
+   "title": "ORAS5 global ocean reanalysis monthly time-series data from 1958 to present",
+   "licence": "CC-BY-4.0",
+   "doi": null,
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "ECMWF"
+   ],
+   "t0": "1958-01-01",
+   "t1": "2025-01-01",
+   "span_years": 67.00068446269678,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-11-18T00:00:00Z",
+   "published": "2026-04-27T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2956
+  },
+  {
+   "id": "projections-cmip6",
+   "title": "CMIP6 climate projections",
+   "licence": "other",
+   "doi": "10.24381/cds.c866074c",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1850-01-01",
+   "t1": "2300-12-31",
+   "span_years": 450.98699520876113,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-11-16T00:00:00Z",
+   "published": "2021-03-23T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1953
+  },
+  {
+   "id": "satellite-ocean-colour",
+   "title": "Ocean colour from 1997 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.f85b319d",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (biochemistry)"
+   ],
+   "prov": [],
+   "t0": "1997-09-01",
+   "t1": "2026-09-30",
+   "span_years": 29.078713210130047,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-11-09T00:00:00Z",
+   "published": "2019-11-21T00:00:00Z",
+   "freq": "Quarterly",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2032
+  },
+  {
+   "id": "multi-origin-igcc-climate-change-indicators",
+   "title": "Indicators of global climate change (IGCC) from 1750 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/51f142e5",
+   "prod": [
+    "Climate indices"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)",
+    "Land (hydrology)",
+    "Atmosphere (surface)",
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1750-01-01",
+   "t1": "2025-12-31",
+   "span_years": 275.9917864476386,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-11-05T00:00:00Z",
+   "published": "2026-10-19T00:00:00Z",
+   "freq": "Annually",
+   "disabled": null,
+   "nkw": 9,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2809
+  },
+  {
+   "id": "satellite-ozone-v1",
+   "title": "Ozone monthly gridded data from 1970 to present derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.4ebfe4eb",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)"
+   ],
+   "prov": [],
+   "t0": "1970-04-01",
+   "t1": "2026-07-01",
+   "span_years": 56.24914442162902,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-11-03T00:00:00Z",
+   "published": "2020-12-21T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2546
+  },
+  {
+   "id": "insitu-observations-surface-land",
+   "title": "Global land surface atmospheric variables from 1718 to present from comprehensive in-situ observations",
+   "licence": "other",
+   "doi": "10.24381/cds.cf5f3bac",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1718-01-01",
+   "t1": "2026-02-26",
+   "span_years": 308.1478439425051,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-11-02T00:00:00Z",
+   "published": "2021-08-19T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3389
+  },
+  {
+   "id": "sis-ecde-climate-indicators",
+   "title": "Climate indicators for Europe from 1940 to 2100 derived from reanalysis and climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": null,
+   "prod": [
+    "Reanalysis",
+    "Climate projections",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2100-12-31",
+   "span_years": 160.99657768651608,
+   "bbox": [
+    -25.0,
+    35.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 70.0,
+   "lat_span": 37.0,
+   "updated": "2026-10-30T00:00:00Z",
+   "published": "2024-04-25T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 9,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3322
+  },
+  {
+   "id": "sis-ecde-aggregated-climate-indicators",
+   "title": "Aggregated climate indicators for Europe from 1940 to 2100 derived from reanalysis and multi-model climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/accabcec",
+   "prod": [
+    "Reanalysis",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (biosphere)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1940-01-01",
+   "t1": "2100-12-31",
+   "span_years": 160.99657768651608,
+   "bbox": [
+    -25.0,
+    35.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 70.0,
+   "lat_span": 37.0,
+   "updated": "2026-10-30T00:00:00Z",
+   "published": "2026-09-10T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1967
+  },
+  {
+   "id": "satellite-snow-cover-extent",
+   "title": "Snow cover extent from 1982 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/f08dd877",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "1982-01-01",
+   "t1": "2026-03-31",
+   "span_years": 44.24366872005476,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-10-30T00:00:00Z",
+   "published": "2026-03-15T00:00:00Z",
+   "freq": "Quarterly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1769
+  },
+  {
+   "id": "insitu-gridded-observations-nordic",
+   "title": "Nordic gridded temperature and precipitation data from 1961 to present derived from in-situ observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.e8f4a10c",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1961-01-01",
+   "t1": "2025-09-18",
+   "span_years": 64.71184120465435,
+   "bbox": [
+    4.0,
+    43.0,
+    17.5,
+    49.0
+   ],
+   "lon_span": 13.5,
+   "lat_span": 6.0,
+   "updated": "2026-10-27T00:00:00Z",
+   "published": "2021-11-01T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1188
+  },
+  {
+   "id": "satellite-sea-surface-temperature-ensemble-product",
+   "title": "Sea surface temperature daily gridded data from 1981 to 2016 derived from a multi-product satellite-based ensemble",
+   "licence": "other",
+   "doi": "10.24381/cds.ab205634",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1981-09-01",
+   "t1": "2016-12-31",
+   "span_years": 35.331964407939765,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-10-21T00:00:00Z",
+   "published": "2019-02-18T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2845
+  },
+  {
+   "id": "satellite-surface-radiation-budget",
+   "title": "Surface radiation budget from 1979 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.cea58b5a",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S",
+    "ESA CCI",
+    "EUMETSAT SAF"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2026-06-30",
+   "span_years": 47.493497604380565,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-10-20T00:00:00Z",
+   "published": "2020-10-20T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2525
+  },
+  {
+   "id": "satellite-precipitation",
+   "title": "Precipitation monthly and daily gridded data from 1979 to present derived from satellite measurements",
+   "licence": "other",
+   "doi": "10.24381/cds.c14d9324",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1979-01-01",
+   "t1": "2025-12-31",
+   "span_years": 46.997946611909654,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-10-06T00:00:00Z",
+   "published": "2021-01-29T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 1623
+  },
+  {
+   "id": "reanalysis-cerra-land-timeseries",
+   "title": "CERRA-Land sub-daily time-series regional reanalysis data for Europe from 1984 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/e86fa03b",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1984-09-01",
+   "t1": "2026-01-01",
+   "span_years": 41.333333333333336,
+   "bbox": [
+    -60.0,
+    15.0,
+    74.95,
+    79.95
+   ],
+   "lon_span": 134.95,
+   "lat_span": 64.95,
+   "updated": "2026-10-02T00:00:00Z",
+   "published": "2026-09-22T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2886
+  },
+  {
+   "id": "derived-near-surface-meteorological-variables",
+   "title": "Near surface meteorological variables from 1979 to present derived from bias-corrected reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.20d54e34",
+   "prod": [
+    "Derived reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1979-01-01",
+   "t1": "2024-12-31",
+   "span_years": 45.998631074606436,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-10-01T00:00:00Z",
+   "published": "2020-02-11T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1785
+  },
+  {
+   "id": "satellite-sea-ice-thickness",
+   "title": "Sea ice thickness gridded data for the Arctic derived from satellite observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.6679a99a",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1995-10-01",
+   "t1": "2026-04-12",
+   "span_years": 30.529774127310063,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-09-15T00:00:00Z",
+   "published": "2020-12-21T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2011
+  },
+  {
+   "id": "insitu-observations-surface-marine",
+   "title": "Global marine surface meteorological variables from 1850 to present from comprehensive in-situ observations",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.27f643d7",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Ocean (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1850-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-08-13T00:00:00Z",
+   "published": "2021-12-16T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2199
+  },
+  {
+   "id": "reanalysis-era5-pressure-levels-timeseries",
+   "title": "ERA5 hourly time-series data on pressure levels from 1940 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/af48f136",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1940-01-01",
+   "t1": "2026-07-23",
+   "span_years": 86.55715263518138,
+   "bbox": [
+    -180.0,
+    -90.0,
+    179.75,
+    90.0
+   ],
+   "lon_span": 359.75,
+   "lat_span": 180.0,
+   "updated": "2026-08-07T00:00:00Z",
+   "published": "2026-08-07T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1814
+  },
+  {
+   "id": "satellite-land-surface-temperature",
+   "title": "Land surface temperature monthly gridded data from 1995 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/7058b4fd",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1995-06-01",
+   "t1": "2024-12-31",
+   "span_years": 29.585215605749486,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-08-06T00:00:00Z",
+   "published": "2026-02-23T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1998
+  },
+  {
+   "id": "sis-hydrology-europe-seasonal-reforecast",
+   "title": "Multi-model hydrological seasonal reforecasts for Europe",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/84dbf36e",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1993-01-01",
+   "t1": "2017-06-30",
+   "span_years": 24.49281314168378,
+   "bbox": [
+    -25.0,
+    34.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 70.0,
+   "lat_span": 38.0,
+   "updated": "2026-07-27T00:00:00Z",
+   "published": "2026-07-27T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2124
+  },
+  {
+   "id": "sis-hydrology-europe-seasonal",
+   "title": "Multi-model hydrological seasonal forecasts and historical simulations for Europe",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/ebac3954",
+   "prod": [
+    "Seasonal forecasts"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1992-12-01",
+   "t1": "2026-06-01",
+   "span_years": 33.497604380561256,
+   "bbox": [
+    -25.0,
+    34.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 70.0,
+   "lat_span": 38.0,
+   "updated": "2026-07-27T00:00:00Z",
+   "published": "2026-07-27T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2588
+  },
+  {
+   "id": "sis-energy-derived-projections",
+   "title": "Climate and energy indicators for Europe from 2005 to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.f6951a62",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1970-01-01",
+   "t1": "2100-01-01",
+   "span_years": 129.99863107460644,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2026-07-24T00:00:00Z",
+   "published": "2021-04-26T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2212
+  },
+  {
+   "id": "insitu-observations-gruan-reference-network",
+   "title": "In situ temperature, relative humidity and wind profiles from 2006 to March 2020 from the GRUAN reference network",
+   "licence": "other",
+   "doi": "10.24381/cds.1833f584",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1978-01-01",
+   "t1": "2018-10-17",
+   "span_years": 40.79123887748118,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-07-23T00:00:00Z",
+   "published": "2020-04-27T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2095
+  },
+  {
+   "id": "insitu-observations-near-surface-temperature-us-climate-reference-network",
+   "title": "In situ observations of meteorological and soil variables from the US Climate Reference Network near the surface from 2006 to present",
+   "licence": "other",
+   "doi": "10.24381/cds.d1f4864d",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "2006-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-07-23T00:00:00Z",
+   "published": "2023-10-24T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": "Download form temporarily closed. ",
+   "nkw": 4,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1948
+  },
+  {
+   "id": "insitu-observations-woudc-ozone-total-column-and-profiles",
+   "title": "In situ total column ozone and ozone soundings from 1924 to present from the World Ozone and Ultraviolet Radiation Data Centre",
+   "licence": "other",
+   "doi": "10.24381/cds.99842490",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (composition)",
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1924-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-07-23T00:00:00Z",
+   "published": "2021-11-04T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 716
+  },
+  {
+   "id": "insitu-observations-igra-baseline-network",
+   "title": "In situ observations of meteorological variables from the Integrated Global Radiosounding Archive and the Radiosounding Harmonization dataset from 1978 onward",
+   "licence": "other",
+   "doi": "10.24381/cds.f101d0bf",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1978-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-07-23T00:00:00Z",
+   "published": "2021-12-16T00:00:00Z",
+   "freq": "Irregular",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2597
+  },
+  {
+   "id": "projections-cordex-domains-single-levels",
+   "title": "CORDEX regional climate model data on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.bc91edc3",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1948-01-01",
+   "t1": "2101-12-31",
+   "span_years": 153.9958932238193,
+   "bbox": [
+    360.0,
+    -90.0,
+    0.0,
+    90.0
+   ],
+   "lon_span": -360.0,
+   "lat_span": 180.0,
+   "updated": "2026-07-09T00:00:00Z",
+   "published": "2019-08-27T00:00:00Z",
+   "freq": "As needed",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 4929
+  },
+  {
+   "id": "multi-origin-c3s-atlas",
+   "title": "Gridded dataset underpinning the Copernicus Interactive Climate Atlas",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.h35hb680",
+   "prod": [
+    "Reanalysis",
+    "In-situ observations",
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1850-01-01",
+   "t1": "2100-12-31",
+   "span_years": 250.99247091033538,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-05-28T00:00:00Z",
+   "published": "2024-06-17T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 9,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2062
+  },
+  {
+   "id": "sis-agroclimatic-indicators",
+   "title": "Agroclimatic indicators from 1951 to 2099 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.dad6e055",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "1951-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2019-12-02T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2089
+  },
+  {
+   "id": "reanalysis-pan-carra",
+   "title": "Pan-Arctic regional reanalysis sub-daily data from 1986 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/f5effe24",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Land (cryosphere)",
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1985-09-01",
+   "t1": "2025-12-31",
+   "span_years": 40.33127994524298,
+   "bbox": [
+    15.0,
+    60.0,
+    65.0,
+    72.0
+   ],
+   "lon_span": 50.0,
+   "lat_span": 12.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2025-12-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2003
+  },
+  {
+   "id": "sis-extreme-indices-cmip6",
+   "title": "Climate extreme indices and heat stress indicators derived from CMIP6 global climate projections",
+   "licence": "other",
+   "doi": "10.24381/cds.776e08bd",
+   "prod": [
+    "Climate projections",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": null,
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2022-01-14T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2497
+  },
+  {
+   "id": "sis-marine-properties",
+   "title": "Marine biogeochemistry data for the Northwest European Shelf and Mediterranean Sea from 2006 up to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.dcc9295c",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Ocean (biology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2018-12-31",
+   "span_years": 39.997262149212865,
+   "bbox": [
+    -20.0,
+    11.0,
+    37.0,
+    65.0
+   ],
+   "lon_span": 57.0,
+   "lat_span": 54.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2020-01-16T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2731
+  },
+  {
+   "id": "sis-biodiversity-cmip5-regional",
+   "title": "Downscaled bioclimatic indicators for selected regions from 1950 to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.0ab27596",
+   "prod": [
+    "Climate projections",
+    "Climate indices"
+   ],
+   "temp": [
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2099-12-31",
+   "span_years": 149.9958932238193,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-09-09T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1302
+  },
+  {
+   "id": "sis-tourism-fire-danger-indicators",
+   "title": "Fire danger indicators for Europe from 1970 to 2098 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.ca755de7",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [],
+   "t0": "1970-01-01",
+   "t1": "2098-12-31",
+   "span_years": 128.99657768651608,
+   "bbox": [
+    -44.6,
+    22.0,
+    65.0,
+    72.6
+   ],
+   "lon_span": 109.6,
+   "lat_span": 50.599999999999994,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2020-09-07T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2860
+  },
+  {
+   "id": "sis-ocean-wave-indicators",
+   "title": "Ocean surface wave indicators for the European coast from 1977 to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.1a072dd6",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1976-01-01",
+   "t1": "2100-12-31",
+   "span_years": 124.99657768651609,
+   "bbox": [
+    -30.0,
+    25.0,
+    45.0,
+    72.5
+   ],
+   "lon_span": 75.0,
+   "lat_span": 47.5,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2020-06-05T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1654
+  },
+  {
+   "id": "sis-hydrology-meteorology-derived-projections",
+   "title": "Temperature and precipitation climate impact indicators from 1970 to 2100 derived from European climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.9eed87d5",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1970-01-01",
+   "t1": "2100-12-31",
+   "span_years": 130.9952087611225,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-05-05T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2235
+  },
+  {
+   "id": "sis-european-wind-storm-indicators",
+   "title": "Winter windstorm indicators for Europe from 1979 to 2021 derived from reanalysis",
+   "licence": "other",
+   "doi": "10.24381/cds.9b4ea013",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1986-03-01",
+   "t1": "2011-11-30",
+   "span_years": 25.749486652977414,
+   "bbox": [
+    -20.0,
+    35.0,
+    35.0,
+    70.0
+   ],
+   "lon_span": 55.0,
+   "lat_span": 35.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2022-02-15T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1568
+  },
+  {
+   "id": "sis-biodiversity-era5-global",
+   "title": "Global bioclimatic indicators from 1979 to 2018 derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.bce175f0",
+   "prod": [
+    "Reanalysis",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2018-12-31",
+   "span_years": 39.997262149212865,
+   "bbox": [
+    -179.8,
+    -89.8,
+    179.8,
+    83.8
+   ],
+   "lon_span": 359.6,
+   "lat_span": 173.6,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-09-09T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1180
+  },
+  {
+   "id": "sis-biodiversity-era5-regional",
+   "title": "Downscaled bioclimatic indicators for selected regions from 1979 to 2018 derived from reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.fe90a594",
+   "prod": [
+    "Reanalysis",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": "2018-12-31",
+   "span_years": 39.997262149212865,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-09-09T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1380
+  },
+  {
+   "id": "sis-ocean-wave-timeseries",
+   "title": "Ocean surface wave time series for the European coast from 1976 to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.572bf382",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1976-01-01",
+   "t1": "2100-12-31",
+   "span_years": 124.99657768651609,
+   "bbox": [
+    -30.0,
+    25.0,
+    45.0,
+    72.5
+   ],
+   "lon_span": 75.0,
+   "lat_span": 47.5,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2020-06-19T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1983
+  },
+  {
+   "id": "sis-tourism-snow-indicators",
+   "title": "Mountain tourism meteorological and snow indicators for Europe from 1950 to 2100 derived from reanalysis and climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.2fe6a082",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [],
+   "t0": "1950-01-01",
+   "t1": "2100-01-01",
+   "span_years": 149.99863107460644,
+   "bbox": [
+    -27.3,
+    27.7,
+    44.0,
+    70.0
+   ],
+   "lon_span": 71.3,
+   "lat_span": 42.3,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2020-08-07T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2849
+  },
+  {
+   "id": "sis-biodiversity-cmip5-global",
+   "title": "Global bioclimatic indicators from 1950 to 2100 derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.a37fecb7",
+   "prod": [
+    "Climate projections",
+    "Climate indices"
+   ],
+   "temp": [
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2099-12-31",
+   "span_years": 149.9958932238193,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-09-09T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1234
+  },
+  {
+   "id": "sis-water-level-change-indicators-cmip6",
+   "title": "Global sea level change indicators from 1950 to 2050 derived from reanalysis and high resolution CMIP6 climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.6edf04e0",
+   "prod": [
+    "Reanalysis",
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1951-01-01",
+   "t1": "2050-12-31",
+   "span_years": 99.99726214921287,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2022-07-06T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2324
+  },
+  {
+   "id": "sis-health-vector",
+   "title": "Climatic suitability for the presence and seasonal activity of the Aedes albopictus mosquito for Europe derived from climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.d08ed09a",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (biosphere)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": null,
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2019-11-26T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1093
+  },
+  {
+   "id": "sis-ecv-cmip5-bias-corrected",
+   "title": "Essential climate variables for water sector applications derived from climate projections",
+   "licence": "other",
+   "doi": "10.24381/cds.201321f6",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2000-10-12",
+   "t1": "2018-10-18",
+   "span_years": 18.015058179329227,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2018-12-04T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2527
+  },
+  {
+   "id": "sis-european-risk-extreme-precipitation-indicators",
+   "title": "Extreme precipitation risk indicators for Europe and European cities from 1950 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.3a9c4f89",
+   "prod": [
+    "Climate indices"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2019-12-31",
+   "span_years": 69.99589322381931,
+   "bbox": [
+    -25.0,
+    35.0,
+    40.0,
+    71.0
+   ],
+   "lon_span": 65.0,
+   "lat_span": 36.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2021-09-23T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1993
+  },
+  {
+   "id": "reanalysis-pan-carra-means",
+   "title": "Pan-Arctic regional reanalysis daily and monthly data from 1986 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/b19380d8",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Arctic"
+   ],
+   "domain": [
+    "Land (hydrology)",
+    "Land (cryosphere)",
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1985-10-01",
+   "t1": "2025-12-31",
+   "span_years": 40.24914442162902,
+   "bbox": [
+    15.0,
+    60.0,
+    65.0,
+    72.0
+   ],
+   "lon_span": 50.0,
+   "lat_span": 12.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2025-12-10T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2021
+  },
+  {
+   "id": "sis-water-level-change-timeseries-cmip6",
+   "title": "Global sea level change time series from 1950 to 2050 derived from reanalysis and high resolution CMIP6 climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.a6d42d60",
+   "prod": [
+    "Reanalysis",
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2050-12-31",
+   "span_years": 100.99657768651609,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-05-12T00:00:00Z",
+   "published": "2022-07-06T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1643
+  },
+  {
+   "id": "satellite-snow-water-equivalent",
+   "title": "Snow water equivalent for the Northern Hemisphere from 1979 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/b1c98d44",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "North Hemisphere"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "1979-01-02",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-04-29T00:00:00Z",
+   "published": "2026-04-30T00:00:00Z",
+   "freq": "Quarterly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2167
+  },
+  {
+   "id": "insitu-comprehensive-upper-air-observation-network",
+   "title": "Comprehensive Upper-air Observation Network from 1901 to present",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/ba504f7a",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1901-01-01",
+   "t1": "2024-12-31",
+   "span_years": 123.99726214921287,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-04-28T00:00:00Z",
+   "published": "2025-03-18T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2812
+  },
+  {
+   "id": "insitu-observations-gnss",
+   "title": "In-situ observations of water vapour and atmospheric delay from the ground-based GNSS network from 1996 to present",
+   "licence": "other",
+   "doi": "10.24381/cds.34a04494",
+   "prod": [
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1996-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -89.0,
+    180.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2026-04-28T00:00:00Z",
+   "published": "2021-12-01T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2372
+  },
+  {
+   "id": "satellite-ice-sheet-elevation-change",
+   "title": "Ice sheet surface elevation change rate for Greenland and Antarctica from 1992 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.056d0df7",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Antarctic and Greenland"
+   ],
+   "domain": [
+    "Land (cryosphere)"
+   ],
+   "prov": [],
+   "t0": "1992-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-04-20T00:00:00Z",
+   "published": "2020-10-30T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2549
+  },
+  {
+   "id": "satellite-humidity-profiles",
+   "title": "Tropospheric humidity profiles averaged monthly and zonally from 2006 to present derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.e7b3213f",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "EUMETSAT SAF"
+   ],
+   "t0": "2006-12-01",
+   "t1": "2025-12-01",
+   "span_years": 19.000684462696782,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2026-02-24T00:00:00Z",
+   "published": "2021-01-21T00:00:00Z",
+   "freq": "Semiannual",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2350
+  },
+  {
+   "id": "sis-energy-pecd",
+   "title": "Climate and energy related variables from the Pan-European Climate Database derived from reanalysis and climate projections",
+   "licence": "other",
+   "doi": "10.24381/cds.f323c5ec",
+   "prod": [
+    "Reanalysis",
+    "Climate projections",
+    "Climate indices"
+   ],
+   "temp": [
+    "Past",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1950-01-01",
+   "t1": "2100-12-01",
+   "span_years": 150.91307323750857,
+   "bbox": [
+    -179.8,
+    -89.8,
+    179.8,
+    83.8
+   ],
+   "lon_span": 359.6,
+   "lat_span": 173.6,
+   "updated": "2026-02-15T00:00:00Z",
+   "published": "2024-09-20T00:00:00Z",
+   "freq": "Monthly",
+   "disabled": null,
+   "nkw": 9,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2383
+  },
+  {
+   "id": "satellite-sea-ice-drift",
+   "title": "Sea ice drift daily gridded data derived from satellite observations",
+   "licence": "other",
+   "doi": "10.24381/8e7af13d",
+   "prod": [
+    "Satellite observations"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Ocean (physics)"
+   ],
+   "prov": [],
+   "t0": "1991-01-01",
+   "t1": "2020-12-31",
+   "span_years": 29.998631074606433,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2025-11-07T00:00:00Z",
+   "published": "2025-11-06T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 4,
+   "nlinks": 4,
+   "nassets": 1,
+   "desc_len": 2056
+  },
+  {
+   "id": "insitu-gridded-observations-global-and-regional",
+   "title": "Temperature and precipitation gridded data for global and regional domains derived from in-situ and satellite observations",
+   "licence": "other",
+   "doi": "10.24381/cds.11dedf0c",
+   "prod": [
+    "Satellite observations",
+    "In-situ observations"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [],
+   "t0": "1750-01-01",
+   "t1": "2021-01-01",
+   "span_years": 270.9952087611225,
+   "bbox": [
+    0.0,
+    -90.0,
+    360.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2025-04-09T00:00:00Z",
+   "published": "2021-12-16T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 6,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 3792
+  },
+  {
+   "id": "sis-european-wind-storm-synthetic-events",
+   "title": "Synthetic windstorm events for Europe from 1986 to 2011",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.ce973f02",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1986-01-01",
+   "t1": "2011-11-30",
+   "span_years": 25.911019849418206,
+   "bbox": [
+    -20.0,
+    35.0,
+    35.0,
+    70.0
+   ],
+   "lon_span": 55.0,
+   "lat_span": 35.0,
+   "updated": "2025-01-31T00:00:00Z",
+   "published": "2022-02-15T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2369
+  },
+  {
+   "id": "sis-hydrology-variables-derived-projections",
+   "title": "Hydrology-related climate impact indicators from 1970 to 2100 derived from bias adjusted European climate projections",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.73237ad6",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (surface)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1970-01-01",
+   "t1": "2100-12-31",
+   "span_years": 130.9952087611225,
+   "bbox": [
+    -22.0,
+    27.0,
+    45.0,
+    72.0
+   ],
+   "lon_span": 67.0,
+   "lat_span": 45.0,
+   "updated": "2025-01-31T00:00:00Z",
+   "published": "2021-05-05T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 8,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2496
+  },
+  {
+   "id": "reanalysis-era5-complete",
+   "title": "Complete ERA5 global atmospheric reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.143582cf",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past",
+    "Present"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1949-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2023-05-25T00:00:00Z",
+   "published": "2023-05-25T00:00:00Z",
+   "freq": "Daily",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1457
+  },
+  {
+   "id": "projections-climate-atlas",
+   "title": "Gridded monthly climate projection dataset underpinning the IPCC AR6 Interactive Atlas",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.5292a2b0",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1850-01-01",
+   "t1": "2100-12-31",
+   "span_years": 250.99247091033538,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2023-02-01T00:00:00Z",
+   "published": "2023-02-01T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2567
+  },
+  {
+   "id": "derived-reanalysis-energy-moisture-budget",
+   "title": "Mass-consistent atmospheric energy and moisture budget monthly data from 1979 to present derived from ERA5 reanalysis",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.c2451f6b",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "1979-01-01",
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2022-05-31T00:00:00Z",
+   "published": "2022-05-31T00:00:00Z",
+   "freq": "Annual",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2161
+  },
+  {
+   "id": "projections-cmip6-decadal-prototype",
+   "title": "CMIP6 predictions underpinning the C3S decadal prediction prototypes",
+   "licence": "other",
+   "doi": "10.24381/cds.c82deddb",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1960-01-01",
+   "t1": "2031-12-31",
+   "span_years": 71.99726214921287,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2021-03-23T00:00:00Z",
+   "published": "2021-03-23T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2289
+  },
+  {
+   "id": "projections-cmip5-daily-single-levels",
+   "title": "CMIP5 daily data on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.d3513dbf",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1800-01-01",
+   "t1": "2100-12-31",
+   "span_years": 300.9911019849418,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2019-10-15T00:00:00Z",
+   "published": "2019-10-15T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2851
+  },
+  {
+   "id": "reanalysis-uerra-europe-complete",
+   "title": "Complete UERRA regional reanalysis for Europe from 1961 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.dd7c6d66",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2018-10-18",
+   "t1": "2019-07-31",
+   "span_years": 0.783025325119781,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2019-09-10T00:00:00Z",
+   "published": "2019-09-10T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 4500
+  },
+  {
+   "id": "reanalysis-uerra-europe-height-levels",
+   "title": "UERRA regional reanalysis for Europe on height levels from 1961 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.44ec8078",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2018-10-18",
+   "t1": "2019-07-31",
+   "span_years": 0.783025325119781,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2019-03-04T00:00:00Z",
+   "published": "2019-03-04T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1621
+  },
+  {
+   "id": "reanalysis-uerra-europe-pressure-levels",
+   "title": "UERRA regional reanalysis for Europe on pressure levels from 1961 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.92221551",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2018-10-18",
+   "t1": "2019-07-31",
+   "span_years": 0.783025325119781,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2019-02-27T00:00:00Z",
+   "published": "2019-02-27T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1617
+  },
+  {
+   "id": "reanalysis-uerra-europe-single-levels",
+   "title": "UERRA regional reanalysis for Europe on single levels from 1961 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.32b04ec5",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Atmosphere (upper air)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2018-10-18",
+   "t1": "2019-07-31",
+   "span_years": 0.783025325119781,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2019-02-21T00:00:00Z",
+   "published": "2019-02-21T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2089
+  },
+  {
+   "id": "reanalysis-uerra-europe-soil-levels",
+   "title": "UERRA regional reanalysis for Europe on soil levels from 1961 to 2019",
+   "licence": "CC-BY-4.0",
+   "doi": "10.24381/cds.33525ca7",
+   "prod": [
+    "Reanalysis"
+   ],
+   "temp": [
+    "Past"
+   ],
+   "space": [
+    "Europe"
+   ],
+   "domain": [
+    "Land (hydrology)"
+   ],
+   "prov": [
+    "Copernicus C3S"
+   ],
+   "t0": "2018-10-18",
+   "t1": "2019-07-31",
+   "span_years": 0.783025325119781,
+   "bbox": [
+    335.0,
+    34.0,
+    40.0,
+    72.0
+   ],
+   "lon_span": -295.0,
+   "lat_span": 38.0,
+   "updated": "2019-02-15T00:00:00Z",
+   "published": "2019-02-15T00:00:00Z",
+   "freq": "Not planned",
+   "disabled": null,
+   "nkw": 5,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 1472
+  },
+  {
+   "id": "projections-cmip5-monthly-pressure-levels",
+   "title": "CMIP5 monthly data on pressure levels",
+   "licence": "other",
+   "doi": "10.24381/cds.3b4b5bc9",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1860-01-01",
+   "t1": "2300-12-31",
+   "span_years": 440.98836413415466,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2018-06-14T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2764
+  },
+  {
+   "id": "projections-cmip5-monthly-single-levels",
+   "title": "CMIP5 monthly data on single levels",
+   "licence": "other",
+   "doi": "10.24381/cds.9d44a987",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1860-01-01",
+   "t1": "2300-12-31",
+   "span_years": 440.98836413415466,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2018-06-14T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2848
+  },
+  {
+   "id": "projections-cmip5-daily-pressure-levels",
+   "title": "CMIP5 daily data on pressure levels",
+   "licence": "other",
+   "doi": "10.24381/cds.78d3bd6b",
+   "prod": [
+    "Climate projections"
+   ],
+   "temp": [
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "space": [
+    "Global"
+   ],
+   "domain": [
+    "Atmosphere (surface)",
+    "Atmosphere (upper air)"
+   ],
+   "prov": [],
+   "t0": "1860-01-01",
+   "t1": "2300-12-31",
+   "span_years": 440.98836413415466,
+   "bbox": [
+    0.0,
+    -89.0,
+    360.0,
+    89.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 178.0,
+   "updated": "2018-06-14T00:00:00Z",
+   "published": "2018-06-14T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 7,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 2758
+  },
+  {
+   "id": "provider-c3s-data-rescue-without",
+   "title": "Data Rescue Service from the Copernicus Climate Change Service",
+   "licence": "other",
+   "doi": null,
+   "prod": [],
+   "temp": [],
+   "space": [],
+   "domain": [],
+   "prov": [],
+   "t0": null,
+   "t1": null,
+   "span_years": null,
+   "bbox": [
+    -180.0,
+    -90.0,
+    180.0,
+    90.0
+   ],
+   "lon_span": 360.0,
+   "lat_span": 180.0,
+   "updated": "2017-01-01T00:00:00Z",
+   "published": "2017-01-01T00:00:00Z",
+   "freq": null,
+   "disabled": null,
+   "nkw": 0,
+   "nlinks": 3,
+   "nassets": 1,
+   "desc_len": 896
+  }
+ ],
+ "files": {
+  "cds-collections.json": {
+   "sha256": "ec3e00ffae054ebbb690ed2e6ebb863bd6e04b865fd4ed723e460cca90eaf240",
+   "bytes": 588142
+  },
+  "climate-datasets.html": {
+   "sha256": "dde081586c3d5a4164dd34e05b7cb0e130cd1ace55e6a652484c667ab9b19618",
+   "bytes": 166982
+  }
+ },
+ "fair": {
+  "n": 148,
+  "mean": 88.02702702702703,
+  "median": 92.0,
+  "lo": 11,
+  "hi": 96,
+  "sd": 10.782208785613772
+ },
+ "sanity": {
+  "{'status': 'unknown', 'timestamp': None}": 2,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:11.888525+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:45.510019+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:04.691144+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:47.633808+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:49.170889+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:31.843046+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:49.967435+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:48.325477+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:37.116953+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:43.882265+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:44.867081+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:11.596218+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:46.749465+00:00'}": 1,
+  "{'status': 'down', 'timestamp': '2026-12-27T11:15:14.735149+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:05.703165+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:12.987630+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:37.366106+00:00'}": 1,
+  "{'status': 'warning', 'timestamp': '2026-12-27T11:17:13.219203+00:00'}": 1,
+  "{'status': 'down', 'timestamp': '2026-12-27T11:17:08.524858+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:06.725087+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:49.104524+00:00'}": 1,
+  "{'status': 'warning', 'timestamp': '2026-12-27T11:17:08.225506+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:37.184551+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:46.655174+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:09.433240+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:44.761524+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:52.490073+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:49.026090+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:46.463041+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:45.304477+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:46.752423+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:45.789787+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:10.423946+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:09.369916+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:10.116593+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:10.159701+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:54.222452+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T10:18:30.292122+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T10:17:00.986445+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:02.103227+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:11.087407+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:21.602998+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:21.301117+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:15:59.731297+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:04.958596+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:19.352797+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:25.974390+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:20.144898+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:27.259855+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:20:28.045423+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:49.649978+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:44.112254+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:45.995787+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:40.045949+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:24.705775+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:24.732565+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:45.932435+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:42.713358+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:22.441226+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:22.063451+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:25:04.222009+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:08.512870+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:16.830649+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:36.080647+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:38.192490+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:35.696377+00:00'}": 1,
+  "{'status': 'down', 'timestamp': '2026-12-27T11:16:31.828910+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:25.452360+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:27.238200+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:28.162425+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:28.845583+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:44.406290+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:01.524682+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:04.093114+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:20:33.402536+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:49.218741+00:00'}": 1,
+  "{'status': 'down', 'timestamp': '2026-12-27T11:16:11.277201+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:53.302839+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:54.925642+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:56.162156+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:48.329560+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:19.572434+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:47.334176+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:47.123176+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:59.610117+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:48.493539+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:01.220973+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:51.839628+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:46.621697+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:51.969564+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:51.292860+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:57.509058+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:56.071522+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:58.538447+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:19:31.174020+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:28.210179+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:14.937077+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:16:55.386973+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:27.835584+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:10.425259+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:21.130990+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:44.873193+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:48.483426+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:39.618469+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:21.298645+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:29.010332+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:09.896412+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:54.928492+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:11.904373+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:19.554357+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:29.457038+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:12.283796+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:27.881987+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:19.423781+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:08.641534+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:28.639247+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:12.543936+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:29.410815+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:31.175264+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:46.255526+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:19.829079+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:10.971031+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:20.772095+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:37.460549+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:00.156994+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:38.604460+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:43.513852+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:58.931798+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:19:30.226594+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:43.523747+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:34.373174+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:07.672767+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:49.042440+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:47.348480+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:49.275188+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:54.760089+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:14.370483+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:26.607982+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:54.700554+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:52.969133+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:56.305699+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:17:54.432853+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:13.243049+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:20:35.523535+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:18:33.976740+00:00'}": 1,
+  "{'status': 'available', 'timestamp': '2026-12-27T11:22:05.473371+00:00'}": 1
+ },
+ "has_msg": 9,
+ "prod_detail": {
+  "Reanalysis": {
+   "n": 53,
+   "median_span": 47.964407939767284,
+   "glob": 28,
+   "eu": 18
+  },
+  "Satellite observations": {
+   "n": 45,
+   "median_span": 30.529774127310063,
+   "glob": 40,
+   "eu": 0
+  },
+  "In-situ observations": {
+   "n": 15,
+   "median_span": 123.99726214921287,
+   "glob": 11,
+   "eu": 4
+  },
+  "Climate projections": {
+   "n": 30,
+   "median_span": 130.9952087611225,
+   "glob": 15,
+   "eu": 15
+  },
+  "Climate indices": {
+   "n": 11,
+   "median_span": 149.9958932238193,
+   "glob": 7,
+   "eu": 4
+  },
+  "Seasonal forecasts": {
+   "n": 9,
+   "median_span": 33.91375770020534,
+   "glob": 7,
+   "eu": 2
+  },
+  "Derived reanalysis": {
+   "n": 1,
+   "median_span": 45.998631074606436,
+   "glob": 1,
+   "eu": 0
+  },
+  "untagged": {
+   "n": 1,
+   "median_span": null,
+   "glob": 0,
+   "eu": 0
+  }
+ },
+ "pub_years": {
+  "2021": 29,
+  "2019": 21,
+  "2026": 21,
+  "2018": 20,
+  "2020": 20,
+  "2022": 15,
+  "2025": 9,
+  "2024": 7,
+  "2023": 5,
+  "2017": 1
+ },
+ "upd_years": {
+  "2026": 130,
+  "2019": 6,
+  "2025": 4,
+  "2018": 3,
+  "2023": 2,
+  "2022": 1,
+  "2021": 1,
+  "2017": 1
+ },
+ "dup_titles": 0,
+ "lat_spans": [
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  150.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  150.0,
+  178.0,
+  180.0,
+  180.0,
+  178.0,
+  50.0,
+  178.0,
+  178.0,
+  178.0,
+  23.0,
+  178.0,
+  178.0,
+  179.5,
+  180.0,
+  180.0,
+  175.0,
+  180.0,
+  178.0,
+  180.0,
+  178.0,
+  140.0,
+  178.0,
+  178.0,
+  65.0,
+  140.0,
+  45.0,
+  45.0,
+  45.0,
+  180.0,
+  45.0,
+  180.0,
+  178.0,
+  45.0,
+  180.0,
+  178.0,
+  45.0,
+  173.6,
+  178.0,
+  45.0,
+  180.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  178.0,
+  45.0,
+  42.16,
+  178.0,
+  178.0,
+  178.0,
+  64.95,
+  25.0,
+  25.0,
+  6.0,
+  25.0,
+  12.0,
+  12.0,
+  178.0,
+  180.0,
+  180.0,
+  178.0,
+  178.0,
+  180.0,
+  180.0,
+  180.0,
+  178.0,
+  37.0,
+  37.0,
+  180.0,
+  6.0,
+  178.0,
+  178.0,
+  180.0,
+  64.95,
+  178.0,
+  178.0,
+  180.0,
+  180.0,
+  178.0,
+  38.0,
+  38.0,
+  45.0,
+  178.0,
+  178.0,
+  178.0,
+  180.0,
+  180.0,
+  178.0,
+  180.0,
+  12.0,
+  180.0,
+  54.0,
+  180.0,
+  50.599999999999994,
+  47.5,
+  45.0,
+  35.0,
+  173.6,
+  180.0,
+  47.5,
+  42.3,
+  180.0,
+  180.0,
+  38.0,
+  178.0,
+  36.0,
+  12.0,
+  180.0,
+  180.0,
+  178.0,
+  178.0,
+  180.0,
+  180.0,
+  173.6,
+  180.0,
+  180.0,
+  35.0,
+  45.0,
+  178.0,
+  178.0,
+  180.0,
+  178.0,
+  178.0,
+  38.0,
+  38.0,
+  38.0,
+  38.0,
+  38.0,
+  178.0,
+  178.0,
+  178.0,
+  180.0
+ ],
+ "lat": {
+  "mean": 135.81932432432433,
+  "median": 178.0,
+  "lo": 6.0,
+  "hi": 180.0
+ },
+ "empty_summaries": 148,
+ "links_mean": 3.3783783783783785,
+ "assets_mean": 1,
+ "no_assets": 0,
+ "kw_none": 1,
+ "licence_rows": {
+  "CC-BY-4.0": 95,
+  "other": 53
+ },
+ "sanity_status": {
+  "available": 140,
+  "down": 4,
+  "warning": 2,
+  "unknown": 2
+ },
+ "fair_vals": [
+  92,
+  92,
+  92,
+  92,
+  84,
+  96,
+  84,
+  92,
+  92,
+  92,
+  84,
+  92,
+  92,
+  92,
+  84,
+  88,
+  92,
+  84,
+  92,
+  84,
+  92,
+  84,
+  92,
+  84,
+  84,
+  84,
+  84,
+  96,
+  96,
+  92,
+  96,
+  92,
+  92,
+  92,
+  96,
+  11,
+  11,
+  92,
+  96,
+  92,
+  92,
+  96,
+  92,
+  92,
+  96,
+  92,
+  92,
+  84,
+  92,
+  92,
+  92,
+  96,
+  92,
+  84,
+  84,
+  84,
+  92,
+  84,
+  84,
+  84,
+  84,
+  92,
+  96,
+  84,
+  92,
+  84,
+  92,
+  92,
+  92,
+  92,
+  92,
+  92,
+  92,
+  84,
+  88,
+  84,
+  84,
+  84,
+  84,
+  96,
+  92,
+  92,
+  84,
+  92,
+  92,
+  92,
+  84,
+  84,
+  84,
+  92,
+  92,
+  92,
+  92,
+  96,
+  84,
+  92,
+  92,
+  92,
+  84,
+  84,
+  84,
+  84,
+  84,
+  92,
+  92,
+  92,
+  84,
+  92,
+  92,
+  92,
+  92,
+  92,
+  84,
+  92,
+  92,
+  92,
+  92,
+  92,
+  92,
+  88,
+  84,
+  92,
+  92,
+  92,
+  84,
+  92,
+  84,
+  84,
+  84,
+  84,
+  84,
+  84,
+  92,
+  92,
+  92,
+  92,
+  92,
+  84,
+  84,
+  92,
+  92,
+  92,
+  92,
+  92,
+  84,
+  84,
+  84,
+  38
+ ],
+ "fair_ge90": 91,
+ "fair_lt50": 3
+}
