@@ -78,3 +78,17 @@ Overview · Data · Series · Analyses (106 numbered analyses in eight sections)
 - 'other' is not treated as an open licence.
 - Service state is a snapshot at read time, not a live probe.
 - The FAIR score is the publisher's own and its rubric was not inspected.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+يقدّم السكربت التطبيق على منفذ محلي (بايثون 3، بلا أي اعتماد آخر) ويطبع الرابط في الطرفية؛ افتح `dist/index.html` في المتصفح.
+
+```bash
+bash run.sh
+```
+
+The script serves the app on a local port (python 3, nothing else to install) and prints the URL; open `dist/index.html` in the browser.
