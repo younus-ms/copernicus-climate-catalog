@@ -1,5 +1,8 @@
 # فهرس مجموعات بيانات المناخ من كوبرنيكوس — ١٤٨ مجموعة، مقيسة · Copernicus Climate Datasets Catalogue — 148 collections, measured
 
+**أسئلة يجيبها:** أي المجموعات أطول سجلًا؟ وكم مجموعة تسمّي ترخيصها «أخرى»؟
+**Questions it answers:** Which collections run longest, and how many label their licence only as other?
+
 **الصف ٣٨ في قائمة المية فهرس كامل نشرته واجهة CDS بصيغة STAC، فقيس بدل أن يُتصفح: كم يمتد كل منتج، وأين يغطي، وبأي رخصة، وكم مرة يُعاد بناؤه.**
 **Covers catalogue row 38** (Copernicus Climate Datasets Catalog).
 
