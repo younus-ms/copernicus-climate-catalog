@@ -6,6 +6,8 @@
 **الصف ٣٨ في قائمة المية فهرس كامل نشرته واجهة CDS بصيغة STAC، فقيس بدل أن يُتصفح: كم يمتد كل منتج، وأين يغطي، وبأي رخصة، وكم مرة يُعاد بناؤه.**
 **Covers catalogue row 38** (Copernicus Climate Datasets Catalog).
 
+![الشاشة الرئيسية — Overview](screenshot-overview-ar.png)
+
 ## ما يحتويه المجلد
 `index.html` (ملف واحد يعمل دون إنترنت، عربي/إنجليزي، RTL) · `README.md` · `LOG.md` · `CODE-GUIDE.md` · `source.zip` (سجلات الفهرس الـ١٤٨، وصفحة الفهرس، وسكربتات الحساب والبناء والتحقق، و`fetch.sh`) · `screenshots/` (١٤ صورة، سبع شاشات بلغتين).
 
